@@ -6,7 +6,7 @@ It's a lovely morning in the village, and you **are** a horrible goose.
 
 **[Download Gander](../../releases/latest)** · [gander.ernie.io](https://gander.ernie.io)
 
-[Watch the release trailer](https://youtu.be/0tcuW5C7Qw8)
+[Watch the release trailer](https://youtu.be/fHHNCIzpyME)
 
 ## What it is
 
